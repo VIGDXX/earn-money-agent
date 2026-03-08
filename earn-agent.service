@@ -1,0 +1,16 @@
+[Unit]
+Description=Earn Money Agent - 商机发现
+After=network.target
+
+[Service]
+Type=simple
+User=deploy
+WorkingDirectory=/opt/earn-money-agent
+ExecStart=/opt/earn-money-agent/.venv/bin/python -m earn_agent
+Restart=always
+RestartSec=30
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target

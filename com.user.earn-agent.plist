@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>com.user.earn-agent</string>
+    <key>ProgramArguments</key>
+    <array>
+        <string>/Users/user/ai-try-2026/earn-money-agent/.venv/bin/python</string>
+        <string>-m</string>
+        <string>earn_agent</string>
+    </array>
+    <key>WorkingDirectory</key>
+    <string>/Users/user/ai-try-2026/earn-money-agent</string>
+    <key>StandardOutPath</key>
+    <string>/Users/user/ai-try-2026/earn-money-agent/earn_agent.log</string>
+    <key>StandardErrorPath</key>
+    <string>/Users/user/ai-try-2026/earn-money-agent/earn_agent.log</string>
+    <key>RunAtLoad</key>
+    <true/>
+    <key>KeepAlive</key>
+    <true/>
+</dict>
+</plist>

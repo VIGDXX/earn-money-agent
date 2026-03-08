@@ -1,0 +1,42 @@
+schedule:
+  # Cron expression for the main pipeline run
+  cron: "0 8 * * *"  # Daily at 8:00 AM
+  timezone: "Asia/Shanghai"
+
+pipeline:
+  # Minimum number of sources required to generate a report
+  min_sources: 1
+  # Maximum age of data points in hours
+  max_data_age_hours: 72
+  # Minimum score threshold for opportunities (0-1)
+  min_opportunity_score: 0.6
+
+collectors:
+  # List of enabled collectors (empty = all configured)
+  enabled: []
+  # Default timeout per collector in seconds
+  default_timeout: 60
+  # Max concurrent collectors
+  max_concurrent: 10
+
+analysis:
+  # Max trends to analyze per run
+  max_trends_per_run: 50
+  # Temperature for LLM analysis
+  temperature: 0.7
+  # Max tokens per LLM call
+  max_tokens: 4096
+
+notification:
+  # Retry attempts for notification delivery
+  max_retries: 3
+  # Only notify for opportunities above this score
+  min_notify_score: 0.65
+
+rate_limits:
+  # Requests per minute per domain
+  default_rpm: 30
+  overrides:
+    "api.github.com": 10
+    "hacker-news.firebaseio.com": 30
+    "www.reddit.com": 20
